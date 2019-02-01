@@ -53,3 +53,11 @@
 |      id         |    Integer    | not null, primary key                   |
 |     title       |    String     | not null, unique on notebook_id, index  |
 |    content      |    String     | not null                                |
+
+
+# Playlists-Tracks
+| Column Name     |  Data Type    | Details                                 |
+| :-----------:   |:-------------:| :----:                                  |
+|      id         |    Integer    | not null, primary key                   |
+|     title       |    String     | not null, unique on notebook_id, index  |
+|    content      |    String     | not null                                |

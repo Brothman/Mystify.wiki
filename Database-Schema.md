@@ -24,3 +24,32 @@
 |  notebook_id    |    Integer    | not null, foreign key, index            |
 |   created_at    |    DateTime   | not null                                |
 |   updated_at    |    DateTime   | not null                                |
+
+
+# Artists
+| Column Name     |  Data Type    | Details                                 |
+| :-----------:   |:-------------:| :----:                                  |
+|      id         |    Integer    | not null, primary key                   |
+|     title       |    String     | not null, unique on notebook_id, index  |
+|    content      |    String     | not null                                |
+
+# Albums
+| Column Name     |  Data Type    | Details                                 |
+| :-----------:   |:-------------:| :----:                                  |
+|      id         |    Integer    | not null, primary key                   |
+|     title       |    String     | not null, unique on notebook_id, index  |
+|    content      |    String     | not null                                |
+
+# Tracks
+| Column Name     |  Data Type    | Details                                 |
+| :-----------:   |:-------------:| :----:                                  |
+|      id         |    Integer    | not null, primary key                   |
+|     title       |    String     | not null, unique on notebook_id, index  |
+|    content      |    String     | not null                                |
+
+# Playlists
+| Column Name     |  Data Type    | Details                                 |
+| :-----------:   |:-------------:| :----:                                  |
+|      id         |    Integer    | not null, primary key                   |
+|     title       |    String     | not null, unique on notebook_id, index  |
+|    content      |    String     | not null                                |
